@@ -3,5 +3,5 @@
 
 --2026/02/11--
 *roboflow universe에서 tomato thesis 데이터셋을 찾아 학습하였다.
-*학습 모델: YOLOv11 object detection medium
+*학습 모델: YOLOv11 object detection fast
 *total images : 4718
